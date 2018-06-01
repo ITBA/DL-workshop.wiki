@@ -1,4 +1,6 @@
-## DL Workshop
+### DL Workshop
+
+**Índice:**
 
 1. [Requisitos](https://github.com/ITBA/DL-workshop/wiki/Requisitos)
 2. [Instalación](https://github.com/ITBA/DL-workshop/wiki/Instalaci%C3%B3n)
