@@ -1,5 +1,3 @@
-# Instalación
-
 > Para completar este tutorial deberán tener una mínima noción de cómo usar una terminal *bash*. Si nunca usaron una terminal, proponemos el siguiente [link](https://ryanstutorials.net/linuxtutorial/) con un tutorial simple acerca de la terminal.
 
 Sigan los siguientes pasos para completar los requisitos.
