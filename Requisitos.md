@@ -1,5 +1,3 @@
-# Requisitos
-
 Para ejecutar los programas, deberán tener `python3` y `pip3` instalado.
 
 * `python3` es la tecnología que vamos a estar utilizando.
