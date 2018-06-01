@@ -8,7 +8,7 @@ Para poder correr el programa que consume un video de los Simpsons y clasifica a
 $ python3 live_simpsons.py ./videos/simpsons.mp4
 ```
 
-> Recordar que `$` no forma parte del comando, sino que representa al prompt de la terminal (ustedes solo tienen que tipear "python3 live_simpsons.py".
+> Recordar que `$` no forma parte del comando, sino que representa al prompt de la terminal (ustedes solo tienen que tipear "python3 live_simpsons.py ./videos/simpsons.mp4".
 
 Pueden cambiar el parámetro del video en el comando por el video que ustedes quieren. Por ejemplo, si tiene un video en `/video/demo.mp4`, entonces correr `python3 live_simpsons.py /video/demo.mp4`.
 
